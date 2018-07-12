@@ -17,3 +17,28 @@ So when you set a parent item in draft/pending mode, it can’t have any child e
 ![sidebar](http://tareq.in/kKJPSw+)
 
 When you update, it falls back to another parent and the result becomes unexpected. There’s not much I can do about it.
+
+## I want to change the slug
+
+If you don't want to use the default `docs` slug and want something else, e.g. `documentation`, you can use this code:
+
+```php
+<?php
+
+/**
+ * Changing the `docs` slug to something else
+ *
+ * @param array $args 
+ *
+ * @return array 
+ */
+add_filter( 'wedocs_post_type', function($args) {
+
+    $args['rewrite']['slug'] = 'documentation';
+
+    return $args;
+} );
+
+```
+
+Put this as a [functionality plugin](https://wordimpress.com/building-first-custom-functionality-plugin/) or in your themes `functions.php`
