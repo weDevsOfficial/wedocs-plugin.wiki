@@ -10,8 +10,11 @@ It has various options and parameters:
 * `include`. Default value: `any`. Used for only including certain docs. This parameter takes a comma-separated list of Doc IDs Usage: `[wedocs include="2693,2704,2711"]`
 * `exclude`. Define a comma-separated list of Doc IDs to be excluded from the list. Example: `[wedocs exclude="2693,2704,2711"]`
 * `more`. Default value: `View Details`. Used for the view details text. Usage: `[wedocs more="Read full documentation"]`
+* `items`: Default value: `10`. Used to limit the number of sections to show. Use `-1` to display all the sections.
 
 ## Examples
 `[wedocs col="3" include="2693,2704,2711" more="Read more"]`
 
 `[wedocs col="2" exclude="2693,2704,2711" more="Read more"]`
+
+`[wedocs items="-1"]`
